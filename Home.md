@@ -4,4 +4,4 @@
 
 ***
 
-[Страница главного репозитория проекта](https://github.com/robot-lab/judyst-main-web-service/wiki)
+[Страница главного репозитория проекта](https://github.com/robot-lab/judyst-main-web-service/wiki).
