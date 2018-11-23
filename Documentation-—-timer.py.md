@@ -8,7 +8,7 @@
 
 #### Объявление
 
-* `def __init__(self, name: , file_name: , logging_level: int, accuracy: int)`
+* `def __init__(self, name: str, file_name: str, logging_level: int, accuracy: int)`
 
 #### Параметры
 
