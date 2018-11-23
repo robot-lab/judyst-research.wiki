@@ -63,7 +63,7 @@
 
 #### Объявление
 
-* `def run(self, test_args: , n_times: int)`
+* `def run(self, test_args: tuple, n_times: int)`
 
 #### Параметры
 
