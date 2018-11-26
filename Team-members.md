@@ -28,5 +28,5 @@
 
 Также была проведена сверка дат составления решений, указанных на сайте, с датами непосредственно из текста этих решений. Результаты работы можно посмотреть [здесь](https://github.com/robot-lab/judyst-research/issues/13), а код - [здесь](https://github.com/robot-lab/judyst-research/tree/dates_check). 
 
-При этом я продолжал выполнять основную задачу - об исследовании атрибутов. Код и результат работы можно посмотреть в соответствующей [ветке](https://github.com/robot-lab/judyst-research/tree/attributes_research), описание файлов - в [комментарии]() к задаче. 
+При этом я продолжал выполнять основную задачу - об исследовании атрибутов. Код и результат работы можно посмотреть в соответствующей [ветке](https://github.com/robot-lab/judyst-research/tree/attributes_research), описание файлов - в [комментарии](https://github.com/robot-lab/judyst-research/issues/2#issuecomment-441761703) к задаче. 
 
